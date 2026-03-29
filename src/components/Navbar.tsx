@@ -20,7 +20,7 @@ export default function Navbar() {
   }, [location]);
 
   return (
-    <nav className="sticky top-0 z-50 bg-[#020617]/80 backdrop-blur-md border-b border-white/10">
+    <nav className="sticky top-0 z-50 bg-dark backdrop-blur-md border-b border-white/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           <Link to="/" className="flex items-center space-x-3 group">
@@ -73,7 +73,7 @@ export default function Navbar() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden bg-[#020617] border-b border-white/10"
+            className="md:hidden bg-dark border-b border-white/10"
           >
             <div className="px-4 pt-2 pb-6 space-y-2">
               {navLinks.map((link) => {

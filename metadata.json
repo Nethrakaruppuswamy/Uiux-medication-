@@ -1,0 +1,7 @@
+{
+  "name": "ElderlyCare MedRemind",
+  "description": "A premium, high-contrast medication reminder system designed specifically for elderly care with LocalStorage persistence and browser notifications.",
+  "requestFramePermissions": [
+    "notifications"
+  ]
+}
